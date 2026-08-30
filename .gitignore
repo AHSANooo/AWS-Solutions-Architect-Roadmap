@@ -4,7 +4,6 @@
 .env.*.local
 
 # IDE and editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -50,3 +49,4 @@ __pycache__/
 env/
 venv/
 ENV/
+.gitignore
